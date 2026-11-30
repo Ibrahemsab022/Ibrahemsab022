@@ -14,7 +14,7 @@ Embedded Systems Engineer at **MATGR Mobility Solutions** in Cairo, working on f
 ###
 
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=Ibrahemsab022&label=Profile%20views&color=blueviolet&style=flat" alt="profile views" />
+  <img src="https://komarev.com/ghpvc/?username=Ibrahemsab022&base=620&label=Profile%20views&color=blueviolet&style=flat" alt="profile views" />
 </div>
 
 ###
